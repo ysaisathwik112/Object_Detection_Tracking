@@ -1,0 +1,37 @@
+# DrishtiAI Vision Platform — Requirements
+# Python 3.13 compatible
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── Core Streamlit ────────────────────────────────────────────────────────────
+streamlit>=1.35.0
+
+# ── Computer Vision ───────────────────────────────────────────────────────────
+opencv-python-headless>=4.10.0
+# Note: Use opencv-python instead on local desktop (enables webcam)
+# opencv-python>=4.10.0
+
+# ── AI / ML ───────────────────────────────────────────────────────────────────
+ultralytics>=8.2.0          # YOLOv8 + YOLOv11
+torch>=2.3.0                # PyTorch
+torchvision>=0.18.0         # TorchVision
+
+# ── ONNX (optional, for optimized inference) ─────────────────────────────────
+# onnxruntime>=1.18.0
+# onnxruntime-gpu>=1.18.0   # GPU version
+
+# ── Analytics / Data ─────────────────────────────────────────────────────────
+numpy>=1.26.0
+pandas>=2.2.0
+plotly>=5.22.0
+scipy>=1.13.0               # Optional, for Kalman filter enhancements
+
+# ── System Monitoring ─────────────────────────────────────────────────────────
+psutil>=5.9.0
+
+# ── Export ───────────────────────────────────────────────────────────────────
+openpyxl>=3.1.0             # Excel export
+Pillow>=10.3.0              # Image processing
+
+# ── Optional: GPU Acceleration ────────────────────────────────────────────────
+# Install separately based on CUDA version:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
